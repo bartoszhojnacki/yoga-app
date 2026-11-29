@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T13:46:14+00:00",
+  "updated_at": "2026-11-29T14:45:09+00:00",
   "videos": [
     {
       "id": "3j0qqpLed5k",
@@ -27435,6 +27435,195 @@
         "Spokojna / Yin",
         "Dynamiczna / Vinyasa",
         "Poranna"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "q9w7jVlWaRY",
+      "title": "Backbending z kołem do jogi 40 min ★★★☆ głębiej niż mostek",
+      "channel": "Yoga Home",
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=q9w7jVlWaRY",
+      "description": "W tej sesji skupiamy się na wygięciach w tył z użyciem koła do jogi, co pomaga otworzyć przód ciała i wzmacnia tył ciała.",
+      "intensity": 4,
+      "props": "Koło do jogi",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Biodra"
+      ]
+    },
+    {
+      "id": "bha2coIdBSA",
+      "title": "Day 13: Beginner Yoga Mobility Challenge | Strong & Flexible Hamstrings and Hips",
+      "channel": "YOGA WITH DJ",
+      "duration": 72,
+      "url": "https://www.youtube.com/watch?v=bha2coIdBSA",
+      "description": "Sesja skupia się na mobilności hamstringów i bioder poprzez dynamiczny rozgrzewający zestaw oraz techniki Single Leg RDL.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
+      ]
+    },
+    {
+      "id": "0KEfzzvcp5A",
+      "title": "Day 12: Beginner Yoga Mobility Challenge | Hip Rotation & Deep Squat Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 72,
+      "url": "https://www.youtube.com/watch?v=0KEfzzvcp5A",
+      "description": "Sesja koncentruje się na rotacji bioder i mobilności w głębokim przysiadzie, wykorzystując Dragon Squats.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
+      ]
+    },
+    {
+      "id": "wwYz3_NEt2E",
+      "title": "Slow Down & Let Go | 50 Min Gentle Yoga for Deep Relaxation",
+      "channel": "YOGA WITH DJ",
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=wwYz3_NEt2E",
+      "description": "Łagodny flow jogi, który zachęca do spowolnienia i głębokiego relaksu z wykorzystaniem różnych pozycji rozciągających.",
+      "intensity": 2,
+      "props": "Klocek",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "KIpnPZ69Vpo",
+      "title": "Day 11: Beginner Yoga Mobility Challenge | Strong Legs, Back & Hip Mobility",
+      "channel": "YOGA WITH DJ",
+      "duration": 66,
+      "url": "https://www.youtube.com/watch?v=KIpnPZ69Vpo",
+      "description": "Sesja buduje siłę nóg, pleców i otwarte biodra, kończąc na flow z 3-Legged Down Dog.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "laF0gyiSeFc",
+      "title": "Day 10: Beginner Yoga Mobility Challenge | Full Body Mobility & Balance Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=laF0gyiSeFc",
+      "description": "Sesja mobilności całego ciała z naciskiem na równowagę i stabilność przy użyciu różnych technik.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "GCXerNRc3zQ",
+      "title": "Why You Can't Hold Your Splits | Active Half Split + Pancake for Front Splits",
+      "channel": "YOGA WITH DJ",
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=GCXerNRc3zQ",
+      "description": "Skupiamy się na budowaniu aktywnej siły w biodrach, hamstringach i wewnętrznych udach, aby poprawić kontrolę nad ruchem w splitach.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Biodra"
+      ]
+    },
+    {
+      "id": "WOZDRT7qkAQ",
+      "title": "Day 9: Beginner Yoga Mobility Challenge | Hip Mobility & Pancake Pose with a Chair",
+      "channel": "YOGA WITH DJ",
+      "duration": 72,
+      "url": "https://www.youtube.com/watch?v=WOZDRT7qkAQ",
+      "description": "Sesja łączy mobilność, siłę i elastyczność z wykorzystaniem różnych technik na biodra, zakończona hip flow.",
+      "intensity": 3,
+      "props": "Krzesło",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
+      ]
+    },
+    {
+      "id": "rOPz53QZEKY",
+      "title": "Day 8: Beginner Yoga Mobility Challenge | Dynamic Warm-Up & Hip Mobility",
+      "channel": "YOGA WITH DJ",
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=rOPz53QZEKY",
+      "description": "Sesja skupia się na rozgrzewce dynamicznej i mobilności bioder, z wykorzystaniem pasa i krzesła.",
+      "intensity": 3,
+      "props": "Pas, Krzesło",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "33Sq9Vl3kbE",
+      "title": "Day 7: Beginner Yoga Mobility Challenge | Full Body Gentle Stretch Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 39,
+      "url": "https://www.youtube.com/watch?v=33Sq9Vl3kbE",
+      "description": "Sesja łagodnego rozciągania całego ciała, która korzysta z krzesła i ściany dla dodatkowego wsparcia.",
+      "intensity": 2,
+      "props": "Krzesło, Ściana",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
       ],
       "focus": [
         "Kręgosłup",

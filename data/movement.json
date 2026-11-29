@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T13:46:42+00:00",
+  "updated_at": "2026-11-29T14:45:36+00:00",
   "videos": [
     {
       "id": "eGcLZd8xtg0",
@@ -20668,6 +20668,51 @@
       "body_tags": [
         "Biodra / Hips",
         "Plecy / Back",
+        "Kostki / Ankles",
+        "Całe ciało / Full body"
+      ]
+    },
+    {
+      "id": "HMFzSk65EwY",
+      "title": "Run Stronger, Move Better: 45 Min. Strength + Mobility",
+      "channel": "mobility by julia reppel",
+      "duration": 46,
+      "url": "https://www.youtube.com/watch?v=HMFzSk65EwY",
+      "description": "An intermediate strength training session focusing on single leg balance, lunges, squats, and core exercises, designed for runners.",
+      "intensity": 4,
+      "props": "Dumbbells",
+      "type_tags": [
+        "Mobility",
+        "(P)rehab",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Kolana / Knees",
+        "Plecy / Back",
+        "Kostki / Ankles"
+      ]
+    },
+    {
+      "id": "npXnygrcqNo",
+      "title": "20 Minutes to Feel Loose and Ready Before Your First Coffee",
+      "channel": "mobility by julia reppel",
+      "duration": 21,
+      "url": "https://www.youtube.com/watch?v=npXnygrcqNo",
+      "description": "A morning mobility routine and full body stretch that targets the shoulders, spine, hips, and ankles to enhance flexibility.",
+      "intensity": 2,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "Stretching",
+        "(P)rehab",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
         "Kostki / Ankles",
         "Całe ciało / Full body"
       ]
