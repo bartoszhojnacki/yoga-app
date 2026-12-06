@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:45:36+00:00",
+  "updated_at": "2026-12-06T14:53:21+00:00",
   "videos": [
     {
       "id": "eGcLZd8xtg0",
@@ -20715,6 +20715,48 @@
         "Barki / Shoulders",
         "Kostki / Ankles",
         "Całe ciało / Full body"
+      ]
+    },
+    {
+      "id": "MnMR18Cv1YA",
+      "title": "Level Up Your Shoulder Mobility With Ankle Weights (in 15 Minutes)",
+      "channel": "mobility by julia reppel",
+      "duration": 15,
+      "url": "https://www.youtube.com/watch?v=MnMR18Cv1YA",
+      "description": "An intermediate 15-minute upper body mobility session to build strength and control at the end of your shoulder range using ankle weights.",
+      "intensity": 3,
+      "props": "Ankle weights",
+      "type_tags": [
+        "Mobility",
+        "(P)rehab",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles",
+        "Nadgarstki / Wrists"
+      ]
+    },
+    {
+      "id": "tVmlszZtBjU",
+      "title": "Stop Doing Crunches. Do This for Core Stability (10 Minutes).",
+      "channel": "mobility by julia reppel",
+      "duration": 11,
+      "url": "https://www.youtube.com/watch?v=tVmlszZtBjU",
+      "description": "A 10-minute core stability workout focusing on exercises like bird-dogs, bear lift-offs, side planks, and hollow holds to enhance trunk stability.",
+      "intensity": 3,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "(P)rehab",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back"
       ]
     }
   ]

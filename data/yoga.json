@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:45:09+00:00",
+  "updated_at": "2026-12-06T14:52:53+00:00",
   "videos": [
     {
       "id": "3j0qqpLed5k",
@@ -27628,6 +27628,252 @@
       "focus": [
         "Kręgosłup",
         "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "X4_jWj5ElMw",
+      "title": "25 min Cardio Joga ★★☆☆ metoda rampy krok po kroku (część 1)",
+      "channel": "Yoga Home",
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=X4_jWj5ElMw",
+      "description": "Dynamiczna joga cardio z płynnym przepływem, budująca sekwencję asan krok po kroku.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "0nMWuANuEtA",
+      "title": "Day 20: Beginner Yoga Mobility Challenge | Hips, Spine & Squat Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 43,
+      "url": "https://www.youtube.com/watch?v=0nMWuANuEtA",
+      "description": "Ciągły flow skupiony na mobilności bioder, kręgosłupa i głębokim przysiadzie.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "GtVe5xpEEsA",
+      "title": "Age Strong with Just One Band | 21 Min Strength & Mobility",
+      "channel": "YOGA WITH DJ",
+      "duration": 21,
+      "url": "https://www.youtube.com/watch?v=GtVe5xpEEsA",
+      "description": "Joga łącząca mindful movement z treningiem z użyciem jednej taśmy oporowej.",
+      "intensity": 4,
+      "props": "Taśma oporowa",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core"
+      ]
+    },
+    {
+      "id": "EZE4kPgcOFw",
+      "title": "Day 19: Beginner Yoga Mobility Challenge | 35-Min Full Body Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 35,
+      "url": "https://www.youtube.com/watch?v=EZE4kPgcOFw",
+      "description": "Łagodny całkowity flow dla ciała w celu regeneracji i odpoczynku.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "tJ8cK9Cvh7M",
+      "title": "Full Body Gentle Stretch Flow | Yoga for Tight Hips & Hamstrings – 55 Min",
+      "channel": "YOGA WITH DJ",
+      "duration": 58,
+      "url": "https://www.youtube.com/watch?v=tJ8cK9Cvh7M",
+      "description": "Łagodny flow rozciągający całe ciało, ze szczególnym uwzględnieniem bioder i ścięgien podkolanowych.",
+      "intensity": 2,
+      "props": "Blok",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "das9Ef6ZvtQ",
+      "title": "Day 18: Beginner Yoga Mobility Challenge | Pigeon Pose & Deep Squat Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 56,
+      "url": "https://www.youtube.com/watch?v=das9Ef6ZvtQ",
+      "description": "Ciągły flow z głębokim otwieraniem bioder, w tym postawa gołębia.",
+      "intensity": 3,
+      "props": "Klocki",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "waS42CORBF4",
+      "title": "Release Your Hips | Feet to Hips Yoga Mobility Flow – 55 Min",
+      "channel": "YOGA WITH DJ",
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=waS42CORBF4",
+      "description": "Joga mobilizacyjna pracująca od stóp do bioder w celu uwolnienia napięcia.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna"
+      ],
+      "focus": [
+        "Biodra",
+        "Brzuch / Core"
+      ]
+    },
+    {
+      "id": "yC4mfhKRpuc",
+      "title": "Day 17: Beginner Yoga Mobility Challenge | Build a Body Ready for a 60-Minute Class",
+      "channel": "YOGA WITH DJ",
+      "duration": 58,
+      "url": "https://www.youtube.com/watch?v=yC4mfhKRpuc",
+      "description": "Ciągły flow budujący ciało gotowe do pełnej 60-minutowej klasy jogi.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Biodra"
+      ]
+    },
+    {
+      "id": "-R9PesnN6EM",
+      "title": "Move Well, Age Well – 60 Min Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=-R9PesnN6EM",
+      "description": "Mobility flow koncentrujące się na utrzymaniu sprawności ciała na długi czas.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Biodra",
+        "Brzuch / Core"
+      ]
+    },
+    {
+      "id": "drZuatG2d4I",
+      "title": "Day 16: Beginner Yoga Mobility Challenge | Hips, Hamstrings & Squat Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=drZuatG2d4I",
+      "description": "Session focuses on continuous full body flow emphasizing the hips, hamstrings, and squat mobility, building toward Pancake Pose.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "MDZiybx5Nio",
+      "title": "Day 15: Beginner Yoga Mobility Challenge | 55-Min Full Body Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 56,
+      "url": "https://www.youtube.com/watch?v=MDZiybx5Nio",
+      "description": "This continuous flow increases intensity while working through full body mobility, focusing on ankles, hamstrings, knees, shoulders, spine, wrists, and hips.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "FXqTbBXgxMw",
+      "title": "Day 14: Beginner Yoga Mobility Challenge | Gentle Full Body Stretch: Warm-Up to Floor Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 42,
+      "url": "https://www.youtube.com/watch?v=FXqTbBXgxMw",
+      "description": "Gentle full body stretch session transitioning from warm-up to calming floor flow, targeting hamstrings, hips, and legs.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "9e2SbQf2hpA",
+      "title": "50 Min Full Body Yoga Mobility Flow | Legs, Hips & Core",
+      "channel": "YOGA WITH DJ",
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=9e2SbQf2hpA",
+      "description": "A 50-minute full body yoga mobility flow that combines deep stretches with strength work, focusing on legs, hips, and core.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core",
         "Całe ciało"
       ]
     }
