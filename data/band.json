@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-08T12:26:47+00:00",
+  "updated_at": "2026-12-13T20:36:58+00:00",
   "videos": [
     {
       "id": "IHQxFS-HEu0",
@@ -6634,6 +6634,29 @@
       ],
       "body_tags": [
         "Legs / Nogi",
+        "Back / Plecy",
+        "Chest / Klatka",
+        "Shoulders / Barki",
+        "Arms / Ramiona",
+        "Core / Brzuch"
+      ]
+    },
+    {
+      "id": "dfLVVhKFaqE",
+      "title": "30 Min Resistance Band Workout | Arms, Shoulders, Cardio & Core",
+      "channel": "ACHV PEAK",
+      "duration": 31,
+      "url": "https://www.youtube.com/watch?v=dfLVVhKFaqE",
+      "description": "Join DJ for a 30-minute follow-along workout targeting arms, shoulders, cardio, and core using resistance bands.",
+      "intensity": 3,
+      "props": "Resistance bands",
+      "type_tags": [
+        "Upper body",
+        "Core / Abs",
+        "Cardio / HIIT",
+        "Mobility / Warmup"
+      ],
+      "body_tags": [
         "Back / Plecy",
         "Chest / Klatka",
         "Shoulders / Barki",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:53:21+00:00",
+  "updated_at": "2026-12-13T20:36:48+00:00",
   "videos": [
     {
       "id": "eGcLZd8xtg0",
@@ -20750,6 +20750,70 @@
       "props": "Brak",
       "type_tags": [
         "Mobility",
+        "(P)rehab",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back"
+      ]
+    },
+    {
+      "id": "K5X_acrZFgE",
+      "title": "20 Minute Golfers Flexibility V3! (FOLLOW ALONG)",
+      "channel": "Tom Merrick",
+      "duration": 21,
+      "url": "https://www.youtube.com/watch?v=K5X_acrZFgE",
+      "description": "This is a 20-minute follow-along routine designed to improve flexibility for golfers, focusing on strength and mobility exercises.",
+      "intensity": 3,
+      "props": "Brak",
+      "type_tags": [
+        "Stretching",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles",
+        "Całe ciało / Full body"
+      ]
+    },
+    {
+      "id": "dhg7nTK98II",
+      "title": "If I Only Had 5 Minutes in the Morning, This is What I Would Do (Follow Along, No Talking)",
+      "channel": "mobility by julia reppel",
+      "duration": 5,
+      "url": "https://www.youtube.com/watch?v=dhg7nTK98II",
+      "description": "Join for a 5-minute morning mobility routine that gradually flows from standing spinal rolls to down dog, focusing on loosening the back.",
+      "intensity": 2,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "(P)rehab",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles"
+      ]
+    },
+    {
+      "id": "2H0NpSmin6M",
+      "title": "The Only Hip Flexor Routine You Need (20 Min. Mobility, Strength, Stretch)",
+      "channel": "mobility by julia reppel",
+      "duration": 22,
+      "url": "https://www.youtube.com/watch?v=2H0NpSmin6M",
+      "description": "Engage in an intermediate 20-minute hip flexor routine that includes mobility work, bodyweight strength exercises, and a deep stretch for the hips.",
+      "intensity": 3,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "Stretching",
         "(P)rehab",
         "Strength",
         "Movement / Flow"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:53:32+00:00",
+  "updated_at": "2026-12-13T20:36:58+00:00",
   "note": "Video IDs AI judged not a practice (is_practice=false). Skipped on future runs to save OpenAI calls.",
   "ids": [
     "-39KHTUc7l0",
@@ -1481,6 +1481,7 @@
     "tOAA2KRI7Dw",
     "tPcCPTVOE2g",
     "tQymSdBZTD4",
+    "tUOqh9-XccM",
     "tUoamaY6gFM",
     "tYWJqHpRrDw",
     "tcR_63HDY2U",
@@ -1657,6 +1658,7 @@
     "zbSz9VwOb5I",
     "zcWKMSls0Ug",
     "ze3G1dEd5LM",
+    "zfsXT5tAZGE",
     "zgA1X05reRo",
     "zl8bViPAWXg",
     "zlNhp5zMFaU",
