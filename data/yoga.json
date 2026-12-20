@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:36:24+00:00",
+  "updated_at": "2026-12-20T11:22:43+00:00",
   "videos": [
     {
       "id": "3j0qqpLed5k",
@@ -28166,6 +28166,210 @@
         "Kręgosłup",
         "Biodra",
         "Całe ciało"
+      ]
+    },
+    {
+      "id": "lNue89tA514",
+      "title": "AKTYWNY STRETCHING | Rozruszaj całe ciało i poczuj lekkość",
+      "channel": "Małgorzata Mostowska",
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=lNue89tA514",
+      "description": "Krótkie ćwiczenia aktywnego stretchingu poprawiające mobilność, elastyczność i swobodę ruchu całego ciała.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "AY-ZDnCFFK4",
+      "title": "40 min Cardio Joga dla zaawansowanych ★★★☆ metoda rampy (część 3)",
+      "channel": "Yoga Home",
+      "duration": 41,
+      "url": "https://www.youtube.com/watch?v=AY-ZDnCFFK4",
+      "description": "Dynamiczne cardio flow łączące 17 asan, w tym nowe trudniejsze pozycje dla zaawansowanych.",
+      "intensity": 5,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Biodra"
+      ]
+    },
+    {
+      "id": "afrxmsBf3Dw",
+      "title": "I Added This to My Vinyasa and Everything Changed | 55 Min Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 56,
+      "url": "https://www.youtube.com/watch?v=afrxmsBf3Dw",
+      "description": "55-minutowy flow łączący w sobie elastyczność i siłę poprzez aktywne ruchy i kontrolowane przejścia.",
+      "intensity": 4,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "EALlJoO3kBk",
+      "title": "50 Min Full Body Stretch & Meditation | Release Stress, Unwind & Reset",
+      "channel": "YOGA WITH DJ",
+      "duration": 51,
+      "url": "https://www.youtube.com/watch?v=EALlJoO3kBk",
+      "description": "Łagodny flow całego ciała z medytacją, skupiający się na ukojeniu i rozluźnieniu napięć.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "6_iId8ustQQ",
+      "title": "What I Practice Today So I Can Move Freely at 80 | 45 Min Yoga Mobility",
+      "channel": "YOGA WITH DJ",
+      "duration": 45,
+      "url": "https://www.youtube.com/watch?v=6_iId8ustQQ",
+      "description": "Praktyka 10 ruchów na utrzymanie mobilności i swobody ruchu przez całe życie.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
+      ]
+    },
+    {
+      "id": "CwYbGx5glJU",
+      "title": "The 7 Poses I Never Skip at 48 | 45 Min Yoga Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 44,
+      "url": "https://www.youtube.com/watch?v=CwYbGx5glJU",
+      "description": "Praktyka 7 kluczowych pozycji dla ruchomości stawów, głównie skoncentrowana na różnych partiach ciała.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core"
+      ]
+    },
+    {
+      "id": "vWc60uqwq70",
+      "title": "Day 30: Beginner Yoga Mobility Challenge | Your 7 Key Movements, All in One Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=vWc60uqwq70",
+      "description": "Finalny dzień wyzwania, łączący wszystkie kluczowe ruchy w jeden pełny flow.",
+      "intensity": 4,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "O1ySjaS4frM",
+      "title": "Hips Don't Open by Holding. They Open by Moving. | 39 Min Yoga Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 38,
+      "url": "https://www.youtube.com/watch?v=O1ySjaS4frM",
+      "description": "Flow skoncentrowany na otwieraniu bioder poprzez ruch i kontrolowane pozycje.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core"
+      ]
+    },
+    {
+      "id": "22JF7J83hfI",
+      "title": "Day 29: Beginner Yoga Mobility Challenge | Putting It All Together: Full Body Mobility Flow",
+      "channel": "YOGA WITH DJ",
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=22JF7J83hfI",
+      "description": "Szybki flow łączący wszystkie wcześniej poznane ruchy w ramach wyzwania mobilności.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "QkLLBG80gQQ",
+      "title": "Flexibility vs. Mobility | 55 Min Yoga Mobility Flow for Strength & Control",
+      "channel": "YOGA WITH DJ",
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=QkLLBG80gQQ",
+      "description": "Praktyka różnicy między elastycznością a mobilnością z wykorzystaniem asan i aktywnego ruchu.",
+      "intensity": 4,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "R6ac9grAQZo",
+      "title": "Day 28: Beginner Yoga Mobility Challenge | 33-Min Gentle Stretch Flow with Yoga Blocks",
+      "channel": "YOGA WITH DJ",
+      "duration": 33,
+      "url": "https://www.youtube.com/watch?v=R6ac9grAQZo",
+      "description": "Dzisiaj mamy 33-minutowy łagodny flow, który obejmuje siedem podstawowych pozycji jogi, takich jak Deep Squat i Pigeon Pose, z użyciem klocków do jogi.",
+      "intensity": 2,
+      "props": "Klocki",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
       ]
     }
   ]

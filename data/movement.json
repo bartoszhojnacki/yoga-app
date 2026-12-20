@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:36:48+00:00",
+  "updated_at": "2026-12-20T11:23:12+00:00",
   "videos": [
     {
       "id": "eGcLZd8xtg0",
@@ -20821,6 +20821,51 @@
       "body_tags": [
         "Biodra / Hips",
         "Plecy / Back"
+      ]
+    },
+    {
+      "id": "PGI66aG8x4E",
+      "title": "The 10 Min. Reset Your Body Craves After Travel (Mobility + Stretch)",
+      "channel": "mobility by julia reppel",
+      "duration": 12,
+      "url": "https://www.youtube.com/watch?v=PGI66aG8x4E",
+      "description": "A 10 minute mobility routine and full body stretch to help you loosen up after long flights or hours of sitting.",
+      "intensity": 2,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "Stretching",
+        "(P)rehab",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Całe ciało / Full body"
+      ]
+    },
+    {
+      "id": "YkPkLRoetQY",
+      "title": "Sweaty 30 Min. Hip Mobility Workout With Ankle Weights",
+      "channel": "mobility by julia reppel",
+      "duration": 32,
+      "url": "https://www.youtube.com/watch?v=YkPkLRoetQY",
+      "description": "An intermediate 30 minute weighted hip mobility workout featuring progressive mobility complexes to build strength and control.",
+      "intensity": 4,
+      "props": "Ankle weights",
+      "type_tags": [
+        "Mobility",
+        "(P)rehab",
+        "Strength",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles",
+        "Nadgarstki / Wrists"
       ]
     }
   ]
