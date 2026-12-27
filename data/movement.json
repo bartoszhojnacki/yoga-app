@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:23:12+00:00",
+  "updated_at": "2026-12-27T12:21:21+00:00",
   "videos": [
     {
       "id": "eGcLZd8xtg0",
@@ -20866,6 +20866,54 @@
         "Barki / Shoulders",
         "Kostki / Ankles",
         "Nadgarstki / Wrists"
+      ]
+    },
+    {
+      "id": "t2KmNliMoOo",
+      "title": "10 Min. Morning Mobility Reset Before the New Year",
+      "channel": "mobility by julia reppel",
+      "duration": 12,
+      "url": "https://www.youtube.com/watch?v=t2KmNliMoOo",
+      "description": "Join a gentle 10-minute morning mobility and dynamic stretch routine to loosen up your back, hips, and shoulders.",
+      "intensity": 3,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "Stretching",
+        "(P)rehab",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles",
+        "Nadgarstki / Wrists",
+        "Całe ciało / Full body"
+      ]
+    },
+    {
+      "id": "duLZxkACQNg",
+      "title": "15 Min. of Slow Mobility for Stiff Bodies (No Talking)",
+      "channel": "mobility by julia reppel",
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=duLZxkACQNg",
+      "description": "Experience a calming 15-minute full body stretch and mobility flow at an unhurried pace to promote relaxation and flexibility.",
+      "intensity": 2,
+      "props": "Brak",
+      "type_tags": [
+        "Mobility",
+        "Stretching",
+        "(P)rehab",
+        "Movement / Flow"
+      ],
+      "body_tags": [
+        "Biodra / Hips",
+        "Plecy / Back",
+        "Barki / Shoulders",
+        "Kostki / Ankles",
+        "Nadgarstki / Wrists",
+        "Całe ciało / Full body"
       ]
     }
   ]

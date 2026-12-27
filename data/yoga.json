@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:22:43+00:00",
+  "updated_at": "2026-12-27T12:20:54+00:00",
   "videos": [
     {
       "id": "3j0qqpLed5k",
@@ -28370,6 +28370,142 @@
       "focus": [
         "Kręgosłup",
         "Biodra"
+      ]
+    },
+    {
+      "id": "qAnGG4qrEnQ",
+      "title": "Powitanie księżyca 30 min ★☆☆☆ spokojna joga na święta",
+      "channel": "Yoga Home",
+      "duration": 30,
+      "url": "https://www.youtube.com/watch?v=qAnGG4qrEnQ",
+      "description": "Spokojna praktyka jogi, w której wykonujemy płynne powitania księżyca, rozruszając ciało po świątecznym czasie.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "46yHYEIjqQk",
+      "title": "30 Min Floor Yoga Mobility Flow | 10 Moves for Hips, Spine & Shoulders",
+      "channel": "YOGA WITH DJ",
+      "duration": 33,
+      "url": "https://www.youtube.com/watch?v=46yHYEIjqQk",
+      "description": "Praktyka mobilności jogi, w której wykonujemy 10 łagodnych ruchów skupionych na biodrach, kręgosłupie i ramionach, na podłodze.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "BrjK-XuR2Kg",
+      "title": "30 Min Gentle Yoga Mobility | 10 Moves to Slow Down & Release Tension This Holiday Season",
+      "channel": "YOGA WITH DJ",
+      "duration": 33,
+      "url": "https://www.youtube.com/watch?v=BrjK-XuR2Kg",
+      "description": "Łagodna praktyka jogi, w której wykonujemy 10 ruchów, aby zwolnić tempo, rozluźnić napięcia i połączyć się z ciałem.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Dla początkujących"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra"
+      ]
+    },
+    {
+      "id": "prT8k_l61wA",
+      "title": "37 Min Yoga Mobility for Longevity | 10 Moves I'm Doing Now for My 60s",
+      "channel": "YOGA WITH DJ",
+      "duration": 37,
+      "url": "https://www.youtube.com/watch?v=prT8k_l61wA",
+      "description": "Full body yoga mobility flow, w którym wykonujemy 10 kluczowych ruchów w celu poprawy elastyczności i siły na przyszłość.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "BbJZqrbFiKM",
+      "title": "50 Min Yoga Mobility Flow | Reclaim Your Range of Motion, Hips, Spine & Legs",
+      "channel": "YOGA WITH DJ",
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=BbJZqrbFiKM",
+      "description": "Joga mobilności, w której przywracamy zakres ruchu poprzez delikatne i aktywne ćwiczenia koncentrując się na biodrach, kręgosłupie i nogach.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "3Cz6zmwDucI",
+      "title": "40 Min Gentle Energizing Yoga | Feel Alive Again, Release Fatigue & Restore Your Energy",
+      "channel": "YOGA WITH DJ",
+      "duration": 41,
+      "url": "https://www.youtube.com/watch?v=3Cz6zmwDucI",
+      "description": "Gentle energizing yoga flow, gdzie wykonujemy powolne ruchy i głębokie oddechy, aby uwolnić zmęczenie i przywrócić energię.",
+      "intensity": 2,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa",
+        "Poranna"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Całe ciało"
+      ]
+    },
+    {
+      "id": "S7nYq6WONnk",
+      "title": "Full Body Yoga Mobility Flow | 90/90 Hip Stretches, Skandasana & Butterfly – 59 Min",
+      "channel": "YOGA WITH DJ",
+      "duration": 59,
+      "url": "https://www.youtube.com/watch?v=S7nYq6WONnk",
+      "description": "Pełna praktyka mobilności w jodze, koncentrując się na rozciąganiu wewnętrznym i zewnętrznym bioder przy użyciu pozycji 90/90.",
+      "intensity": 3,
+      "props": "Brak",
+      "style": [
+        "Spokojna / Yin",
+        "Dynamiczna / Vinyasa"
+      ],
+      "focus": [
+        "Kręgosłup",
+        "Biodra",
+        "Brzuch / Core",
+        "Całe ciało"
       ]
     }
   ]
